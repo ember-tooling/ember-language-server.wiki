@@ -2,7 +2,7 @@
 
 ## Implemented features
 
-All features currently only work in Ember-CLI apps that use classic structure. Pods and addons are not supported yet.
+All features currently only work in Ember-CLI apps that use classic structure and are a rough first draft with a lot of room for improvements. Pods and addons are not supported yet.
 
 - Component and helper autocompletion for inline and sub expressions
 - Definition providers for (enable features like "Go To Definition" or "Peek Definition"):
